@@ -57,12 +57,28 @@ function calculatePricing() {
     else if (volume < 5000) { price = 0.89; tier = 'Tier 2 Wholesale'; }
     else { price = 0.58; tier = 'Enterprise'; }
 
+// Update UI with animation
     resultDiv.innerHTML = `
-        Estimated Price: <strong style="color: var(--avocado-ripe); font-size: 1.5rem;">$${price.toFixed(2)}</strong> / unit
-        <br><small style="color: var(--avocado-olive);">${tier} Pricing</small>
+        <div style="animation: scaleIn 0.4s ease-out">
+            Estimated Price: <strong style="color: var(--avocado-ripe); font-size: 1.8rem;">$${price.toFixed(2)}</strong> / unit
+            <br><span style="background: rgba(104, 159, 56, 0.1); padding: 0.3rem 0.8rem; border-radius: 50px; font-size: 0.9rem; color: var(--avocado-olive); font-weight: 700;">${tier} Pricing</span>
+        </div>
     `;
     resultDiv.style.display = 'block';
 }
+
+// Parallax Blobs
+document.addEventListener('mousemove', (e) => {
+    const x = e.clientX / window.innerWidth;
+    const y = e.clientY / window.innerHeight;
+    
+    document.querySelectorAll('.blob').forEach((blob, index) => {
+        const speed = (index + 1) * 30;
+        const xOffset = (window.innerWidth / 2 - e.clientX) / speed;
+        const yOffset = (window.innerHeight / 2 - e.clientY) / speed;
+        blob.style.transform = `translate(${xOffset}px, ${yOffset}px)`;
+    });
+});
 
 // Form handling
 function handleSubmit(e) {
