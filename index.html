@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenGold Avocados | Premium Wholesale & Retail</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background decorative elements -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="glass-nav" id="navbar">
+        <nav>
+            <a href="#" class="logo">
+                <span class="logo-icon"></span>
+                GreenGold
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#wholesale">Wholesale</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span>🌱</span>
+                <span>Est. 2026 • Family Owned</span>
+            </div>
+            
+            <h1>
+                Premium Avocados<br>
+                <span>From Farm to Business</span>
+            </h1>
+            
+            <p>
+                Wholesale distribution with retail quality. We connect sustainable farms 
+                with restaurants, grocers, and avocado lovers who refuse to compromise on freshness.
+            </p>
+            
+            <div class="hero-cta">
+                <button class="glass-button primary" onclick="scrollToSection('wholesale')">
+                    Wholesale Inquiry
+                </button>
+                <button class="glass-button" onclick="scrollToSection('products')">
+                    View Products
+                </button>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="avocado-float"></div>
+            
+            <!-- Floating glass stat cards -->
+            <div class="glass-stat stat-1">
+                <h3>50k+</h3>
+                <p>Avocados Delivered</p>
+            </div>
+            
+            <div class="glass-stat stat-2">
+                <h3>98%</h3>
+                <p>Customer Retention</p>
+            </div>
+            
+            <div class="glass-stat stat-3">
+                <h3>24h</h3>
+                <p>Delivery Time</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-header animate-on-scroll">
+            <h2>How We Serve You</h2>
+            <p>Whether you're stocking a restaurant chain or buying for your family, 
+               we have the perfect avocado solution tailored to your needs.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="glass-card service-card animate-on-scroll">
+                <div class="service-icon">🏢</div>
+                <h3>Wholesale Distribution</h3>
+                <p>Bulk orders for restaurants, hotels, and grocery chains. 
+                   Consistent supply with volume pricing and dedicated account management.</p>
+                <ul class="service-features">
+                    <li>Minimum order: 1,000 units</li>
+                    <li>Custom ripening schedules</li>
+                    <li>Weekly/Monthly contracts</li>
+                    <li>Logistics coordination</li>
+                </ul>
+            </div>
+
+            <div class="glass-card service-card animate-on-scroll">
+                <div class="service-icon">🏪</div>
+                <h3>Retail Boxes</h3>
+                <p>Perfect for small businesses, cafes, and home chefs who want 
+                   restaurant-quality avocados without the wholesale commitment.</p>
+                <ul class="service-features">
+                    <li>Boxes of 24-48 avocados</li>
+                    <li>Mixed ripeness levels</li>
+                    <li>No subscription required</li>
+                    <li>Next-day delivery</li>
+                </ul>
+            </div>
+
+            <div class="glass-card service-card animate-on-scroll">
+                <div class="service-icon">🔄</div>
+                <h3>Subscription Plans</h3>
+                <p>Never run out of avocados again. Automated deliveries based on 
+                   your consumption patterns with flexible pause options.</p>
+                <ul class="service-features">
+                    <li>Weekly or bi-weekly</li>
+                    <li>Adjust quantities anytime</li>
+                    <li>15% discount on retail</li>
+                    <li>Free shipping over $50</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wholesale Portal -->
+    <section class="wholesale-section" id="wholesale">
+        <div class="wholesale-container">
+            <div class="section-header animate-on-scroll">
+                <h2>Wholesale Portal</h2>
+                <p>Real-time inventory tracking, order management, and analytics 
+                   for our B2B partners.</p>
+            </div>
+
+            <div class="dashboard-preview animate-on-scroll">
+                <div class="dashboard-sidebar">
+                    <div class="dashboard-nav-item active"><span>📊</span> Overview</div>
+                    <div class="dashboard-nav-item"><span>📦</span> Orders</div>
+                    <div class="dashboard-nav-item"><span>📈</span> Analytics</div>
+                    <div class="dashboard-nav-item"><span>💳</span> Invoices</div>
+                    <div class="dashboard-nav-item"><span>⚙️</span> Settings</div>
+                </div>
+
+                <div class="dashboard-content">
+                    <div class="metric-card">
+                        <div class="metric-header"><span class="metric-label">Available Stock</span><span>📦</span></div>
+                        <div class="metric-value">12,450</div>
+                        <div class="metric-change">+2,000 this week</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-header"><span class="metric-label">Avg. Price/unit</span><span>💰</span></div>
+                        <div class="metric-value">$1.24</div>
+                        <div class="metric-change">-3% vs last month</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-header"><span class="metric-label">Active Orders</span><span>🚚</span></div>
+                        <div class="metric-value">8</div>
+                        <div class="metric-change">2 pending</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-header"><span class="metric-label">Ripeness Mix</span><span>🥑</span></div>
+                        <div class="metric-value">3-5 Days</div>
+                        <div class="metric-change">Optimal mix</div>
+                    </div>
+
+                    <div class="order-panel">
+                        <h3>Quick Order Calculator</h3>
+                        <p>Enter your estimated monthly volume to see pricing tiers</p>
+                        <div class="bulk-input">
+                            <input type="number" id="volumeInput" placeholder="1000" min="100" step="100">
+                            <span>units/month</span>
+                            <button class="glass-button primary" onclick="calculatePricing()" style="margin-left: 1rem;">
+                                Calculate
+                            </button>
+                        </div>
+                        <div id="pricingResult" style="margin-top: 1.5rem; font-size: 1.25rem; color: var(--avocado-dark); display: none;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="section-header animate-on-scroll">
+            <h2>Our Varieties</h2>
+            <p>Hand-selected for quality and flavor.</p>
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card animate-on-scroll">
+                <div class="product-image"><span class="product-badge">Most Popular</span></div>
+                <div class="product-info">
+                    <h3>Hass Avocados</h3>
+                    <p>Creamy and nutty.</p>
+                    <div class="product-meta">
+                        <div class="price">$1.49 <span class="unit">/ unit</span></div>
+                        <button class="glass-button">Details</button>
+                    </div>
+                </div>
+            </div>
+            <!-- More product cards will be added here with images -->
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <div class="contact-info animate-on-scroll">
+                <h2>Let's Talk</h2>
+                <div class="contact-details">
+                    <div class="contact-item"><span>📍</span> 123 Orchard Lane, AV Valley</div>
+                    <div class="contact-item"><span>📞</span> +1 (555) 123-4567</div>
+                </div>
+            </div>
+
+            <div class="contact-form animate-on-scroll">
+                <form onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label>Business Type</label>
+                        <select id="businessType" onchange="toggleBusinessFields()">
+                            <option value="wholesale">Wholesale</option>
+                            <option value="retail">Retail</option>
+                        </select>
+                    </div>
+                    <div class="form-group"><label>Email</label><input type="email" required></div>
+                    <div class="form-group" id="volumeField"><label>Monthly Volume</label><input type="text"></div>
+                    <div class="form-group"><label>Message</label><textarea rows="4"></textarea></div>
+                    <button type="submit" class="glass-button primary" style="width: 100%;">Send</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
