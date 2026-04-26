@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wholesale Dashboard | AVO-G's GreenGold</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- AUTHENTICATION CHECK -->
+    <script>
+        // Check session storage before rendering page content
+        if (sessionStorage.getItem('isAuth') !== 'true') {
+            window.location.href = 'login.html';
+        }
+    </script>
+</head>
+
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="glass-nav" id="navbar">
+        <nav>
+            <a href="index.html" class="logo">
+                <img src="images/logo-avocado.png" alt="Avocado Photo" class="logo-img">
+                AVO-G's
+            </a>
+            <ul class="nav-links">
+                <li><a href="#" onclick="handleLogout()" style="color:#d32f2f; font-weight:bold;">Secure Logout</a></li>
+            </ul>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+        </nav>
+    </header>
+
+    <section class="wholesale-section" style="padding-top: 120px; min-height: 100vh;">
+        <div class="wholesale-container">
+            <div class="section-header">
+                <h2>Partner Dashboard</h2>
+                <p>Welcome back securely. Real-time inventory tracking, order management, and global analytics.</p>
+            </div>
+
+            <div class="dashboard-preview">
+                <div class="dashboard-sidebar">
+                    <div class="dashboard-nav-item active" data-tab="overview"><span>📊</span> Overview</div>
+                    <div class="dashboard-nav-item" data-tab="orders"><span>📦</span> Orders</div>
+                    <div class="dashboard-nav-item" data-tab="analytics"><span>📈</span> Analytics</div>
+                    <div class="dashboard-nav-item" data-tab="invoices"><span>💳</span> Invoices</div>
+                    <div class="dashboard-nav-item" data-tab="settings"><span>⚙️</span> Settings</div>
+                </div>
+
+                <div class="dashboard-content">
+                    <div class="tab-content active" id="tab-overview">
+                        <div class="metric-card">
+                            <div class="metric-header"><span class="metric-label">Available Stock</span><span>📦</span>
+                            </div>
+                            <div class="metric-value">12,450</div>
+                            <div class="metric-change">+2,000 this week</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-header"><span class="metric-label">Avg. Price/unit</span><span>💰</span>
+                            </div>
+                            <div class="metric-value">$1.24</div>
+                            <div class="metric-change">-3% vs last month</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-header"><span class="metric-label">Active Orders</span><span>🚚</span>
+                            </div>
+                            <div class="metric-value">8</div>
+                            <div class="metric-change">4 to EU, 2 to UAE</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-header"><span class="metric-label">Ripeness Mix</span><span>🥑</span>
+                            </div>
+                            <div class="metric-value">3-5 Days</div>
+                            <div class="metric-change">Optimal mix</div>
+                        </div>
+
+                        <div class="order-panel">
+                            <h3>Quick Order Calculator</h3>
+                            <p>Enter your estimated monthly volume to see pricing tiers</p>
+                            <div class="bulk-input">
+                                <input type="number" id="volumeInput" placeholder="1000" min="100" step="100">
+                                <span>units/month</span>
+                                <button class="glass-button primary" onclick="calculatePricing()"
+                                    style="margin-left: 1rem;">
+                                    Calculate
+                                </button>
+                            </div>
+                            <div id="pricingResult"
+                                style="margin-top: 1.5rem; font-size: 1.25rem; color: var(--avocado-dark); display: none;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="tab-orders">
+                        <div class="order-panel" style="grid-column: 1 / -1;">
+                            <h3>Recent Orders</h3>
+                            <p>You have 8 active orders currently being processed.</p>
+                            <div style="margin-top: 2rem; background: rgba(255,255,255,0.5); padding: 1rem; border-radius: 12px;">
+                                <p style="font-weight: bold; color: var(--avocado-dark);">Order #AVO-9921</p>
+                                <p style="font-size: 0.9rem;">Status: <span style="color: var(--avocado-ripe);">Shipped</span> • 1,500 units</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="tab-analytics">
+                        <div class="order-panel" style="grid-column: 1 / -1;">
+                            <h3>Analytics Dashboard</h3>
+                            <p>Your purchasing trends over the last quarter show a 15% increase in volume.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="tab-invoices">
+                        <div class="order-panel" style="grid-column: 1 / -1;">
+                            <h3>Invoices</h3>
+                            <p>No pending invoices. Last payment received: Oct 15, 2026.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="tab-settings">
+                        <div class="order-panel" style="grid-column: 1 / -1;">
+                            <h3>Account Settings</h3>
+                            <p>Manage your delivery preferences, payment methods, and notification settings.</p>
+                            <button class="glass-button" style="margin-top: 1rem; padding: 0.5rem 1rem;">Edit Profile</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
