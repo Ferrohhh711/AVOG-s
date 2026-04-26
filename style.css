@@ -28,14 +28,7 @@
     --transition-smooth: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-@media (prefers-color-scheme: dark) {
-    :root {
-        --glass-bg: rgba(30, 40, 30, 0.6);
-        --glass-border: rgba(255, 255, 255, 0.1);
-        --avocado-cream: #0f1f0f;
-        --avocado-flesh: #1a2f1a;
-    }
-}
+/* Forced Light UI for Brand Consistency */
 
 *,
 *::before,
